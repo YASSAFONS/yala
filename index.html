@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yalla Gouna | يلا جونة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- الشريط العلوي -->
+  <header class="navbar">
+    <div class="nav-left">
+      <img src="logo.png" alt="Yalla Gouna Logo" class="logo-img" />
+      <div class="brand-text">
+        <h1 id="brandName">Yalla Gouna</h1>
+        <p id="brandTagline">Your Experience Starts Here</p>
+      </div>
+    </div>
+
+    <nav class="nav-center">
+      <a href="#home" id="navHome">الرئيسية</a>
+      <a href="#customize-trip" id="navCustomize">ظبط رحلتك على مزاجك</a>
+    </nav>
+
+    <div class="nav-right">
+      <div class="lang-flags" aria-label="اختيار اللغة">
+        <button type="button" class="flag-btn active" data-lang="ar" title="العربية">
+          <img src="https://flagcdn.com/eg.svg" alt="العربية" class="flag-icon" />
+        </button>
+        <button type="button" class="flag-btn" data-lang="en" title="English">
+          <img src="https://flagcdn.com/gb.svg" alt="English" class="flag-icon" />
+        </button>
+        <button type="button" class="flag-btn" data-lang="de" title="Deutsch">
+          <img src="https://flagcdn.com/de.svg" alt="Deutsch" class="flag-icon" />
+        </button>
+        <button type="button" class="flag-btn" data-lang="ru" title="Русский">
+          <img src="https://flagcdn.com/ru.svg" alt="Русский" class="flag-icon" />
+        </button>
+      </div>
+      <button type="button" class="book-btn" id="bookNowBtn">احجز الآن</button>
+    </div>
+  </header>
+
+  <!-- القسم الرئيسي -->
+  <main id="home" class="hero-section">
+    <div class="hero-grid">
+
+      <!-- 3/4: صورة + عنوان + وصف -->
+      <div class="hero-image-box">
+        <img src="bg.jpg" alt="El Gouna" class="hero-bg-img" />
+        <div class="hero-image-overlay"></div>
+        <div class="hero-image-text">
+          <h2 id="heroTitle">اكتشف الجونة على طريقتك</h2>
+          <p id="heroDesc">رحلات بحرية، مغامرات سفاري، يخت خاص، وإقامات مصممة لراحتك في قلب الجونة.</p>
+        </div>
+      </div>
+
+      <!-- 1/4: مكان الفيديو -->
+      <div class="hero-video-box" id="videoBox">
+        <video src="promo.mp4" controls autoplay muted loop playsinline></video>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ظبط رحلتك على مزاجك + استكشف رحلتك على مزاجك -->
+  <section id="customize-trip" class="trip-section">
+    <div class="trip-container">
+      <div class="trip-top-bar">
+        <div class="trip-intro">
+          <h2 id="customizeTitle">ظبط رحلتك على مزاجك</h2>
+          <p id="customizeSubtitle">اختر البرامج والكميات اللي تناسبك، أو افتح التفاصيل لاستكشاف كل برنامج بالصور والمعلومات.</p>
+        </div>
+        <button type="button" class="explore-toggle-btn" id="exploreToggleBtn">
+          استكشف رحلتك على مزاجك
+        </button>
+      </div>
+
+      <!-- يفتح عند الضغط على استكشف رحلتك على مزاجك -->
+      <div class="explore-panel" id="explorePanel">
+        <div class="programs-grid" id="programsGrid">
+
+          <div class="programs-grid" id="programsGrid">
+
+          <!-- 1. جولة حرة -->
+          <div class="program-card" data-program="free-tour">
+            <div class="program-card-top">
+              <button type="button" class="select-prog-btn" data-select="free-tour">اختار</button>
+            </div>
+            <div class="program-body">
+              <span class="program-title" id="progFreeTourTitle">جولة حرة</span>
+              <span class="program-sub" id="progFreeTourSub">استكشف الجونة</span>
+            </div>
+            <div class="card-footer">
+              <button type="button" class="details-card-btn" data-open="free-tour" id="btnDetailsFreeTour">التفاصيل</button>
+            </div>
+          </div>
+
+          <!-- 2. يخت -->
+          <div class="program-card" data-program="yacht">
+            <div class="program-card-top">
+              <button type="button" class="select-prog-btn" data-select="yacht">اختار</button>
+            </div>
+            <div class="program-body">
+              <span class="program-title" id="progYachtTitle">يخت</span>
+              <span class="program-sub" id="progYachtSub">رحلات بحرية ويخوت</span>
+            </div>
+            <div class="card-footer">
+              <button type="button" class="details-card-btn" data-open="yacht" id="btnDetailsYacht">التفاصيل</button>
+            </div>
+          </div>
+
+          <!-- 3. nwera وزوني -->
+          <div class="program-card" data-program="nwera-zoni">
+            <div class="program-card-top">
+              <button type="button" class="select-prog-btn" data-select="nwera-zoni">اختار</button>
+            </div>
+            <div class="program-body">
+              <span class="program-title" id="progNweraZoniTitle">nwera وزوني</span>
+              <span class="program-sub" id="progNweraZoniSub">خميس وجمعة</span>
+            </div>
+            <div class="card-footer">
+              <button type="button" class="details-card-btn" data-open="nwera-zoni" id="btnDetailsNweraZoni">التفاصيل</button>
+            </div>
+          </div>
+
+          <!-- 4. أرورا حفلات -->
+          <div class="program-card" data-program="aurora">
+            <div class="program-card-top">
+              <button type="button" class="select-prog-btn" data-select="aurora">اختار</button>
+            </div>
+            <div class="program-body">
+              <span class="program-title" id="progAuroraTitle">أرورا حفلات</span>
+              <span class="program-sub" id="progAuroraSub">خميس وجمعة وسبت</span>
+            </div>
+            <div class="card-footer">
+              <button type="button" class="details-card-btn" data-open="aurora" id="btnDetailsAurora">التفاصيل</button>
+            </div>
+          </div>
+
+          <!-- 5. الإقامة -->
+          <div class="program-card" data-program="stay">
+            <div class="program-card-top">
+              <button type="button" class="select-prog-btn" data-select="stay">اختار</button>
+            </div>
+            <div class="program-body">
+              <span class="program-title" id="progStayTitle">الإقامة</span>
+              <span class="program-sub" id="progStaySub">فنادق ووحدات سكنية</span>
+            </div>
+            <div class="card-footer">
+              <button type="button" class="details-card-btn" data-open="stay" id="btnDetailsStay">التفاصيل</button>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- يفتح عند الضغط على التفاصيل: صورة + كلام مكتوب -->
+       
+  
+
+        
+
+        <!-- ملخص البرامج المختارة والكميات -->
+        <div class="selected-summary-box" id="selectedSummaryBox">
+          <div class="summary-header">
+            <h3 id="summaryHeading">البرامج المختارة</h3>
+            <span id="selectedCountBadge" class="summary-count">0</span>
+          </div>
+          <ul id="selectedSummaryList" class="summary-list"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+  <!-- صفحة التفاصيل البيضاء الكاملة (تظهر عند الضغط على التفاصيل) -->
+<section id="programDetailPage" class="detail-fullpage" aria-hidden="true">
+  <div class="detail-fullpage-bar">
+    <button type="button" id="backFromDetailBtn" class="detail-back-btn">رجوع</button>
+    <span id="detailPageProgramLabel" class="detail-page-label"></span>
+  </div>
+  <div id="detailCustomContent" class="detail-custom-content">
+    <!-- هنا هتضيف الصور والكلام بتاعك بنفسك -->
+  </div>
+</section>
+<section id="programDetailPage" class="detail-fullpage" aria-hidden="true">
+  <div class="detail-fullpage-bar">
+    <button type="button" id="backFromDetailBtn" class="detail-back-btn">رجوع</button>
+    <span id="detailPageProgramLabel" class="detail-page-label"></span>
+  </div>
+  <div id="detailCustomContent" class="detail-custom-content">
+    <div id="detailDatePicker" class="detail-date-picker"></div>
+  </div>
+</section>
+</body>
+</html>
